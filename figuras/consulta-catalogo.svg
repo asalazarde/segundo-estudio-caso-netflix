@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="480" height="430" preserveAspectRatio="xMinYMin meet" viewBox="0 0 480 430" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="480" height="430"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-430)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="100" y="365" width="280" height="54" rx="7" ry="7" style="stroke: rgb(13%,30%,43%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<text x="189.2646484375" y="399" style="font-family: Arial-Bold; font-size: 11px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,798) scale(1,-1)">Servicio autorizado</text>
+			<text x="198.7265625" y="378" style="font-family: Arial; font-size: 9px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,756) scale(1,-1)">Solicitud: id del título</text>
+			<rect x="100" y="265" width="280" height="54" rx="7" ry="7" style="stroke: rgb(13%,30%,43%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<text x="179.1884765625" y="299" style="font-family: Arial-Bold; font-size: 11px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,598) scale(1,-1)">Índice por identificador</text>
+			<text x="192.85107421875" y="278" style="font-family: Arial; font-size: 9px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,556) scale(1,-1)">id -&gt; ordinal del registro</text>
+			<rect x="100" y="165" width="280" height="54" rx="7" ry="7" style="stroke: rgb(13%,30%,43%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<text x="164.5146484375" y="199" style="font-family: Arial-Bold; font-size: 11px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,398) scale(1,-1)">Registros compactos Hollow</text>
+			<text x="178.97314453125" y="178" style="font-family: Arial; font-size: 9px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,356) scale(1,-1)">Arreglos y referencias internas</text>
+			<rect x="10" y="65" width="140" height="54" rx="7" ry="7" style="stroke: rgb(13%,30%,43%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<text x="68.084228515625" y="99" style="font-family: Arial-Bold; font-size: 11px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,198) scale(1,-1)">LIST</text>
+			<text x="32.71923828124999" y="78" style="font-family: Arial; font-size: 9px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,156) scale(1,-1)">Episodios en secuencia</text>
+			<rect x="170" y="65" width="140" height="54" rx="7" ry="7" style="stroke: rgb(13%,30%,43%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<text x="229.303466796875" y="99" style="font-family: Arial-Bold; font-size: 11px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,198) scale(1,-1)">SET</text>
+			<text x="203.729736328125" y="78" style="font-family: Arial; font-size: 9px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,156) scale(1,-1)">Categorías únicas</text>
+			<rect x="330" y="65" width="140" height="54" rx="7" ry="7" style="stroke: rgb(13%,30%,43%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<text x="387.778076171875" y="99" style="font-family: Arial-Bold; font-size: 11px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,198) scale(1,-1)">MAP</text>
+			<text x="357.10498046875" y="78" style="font-family: Arial; font-size: 9px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,156) scale(1,-1)">Idioma -&gt; descripción</text>
+			<path d="M 240,365 L 240,319 Z" style="stroke: rgb(67%,35%,8%); stroke-linecap: butt; stroke-width: 1.5; stroke-dasharray: 5, 3;"/>
+			<polygon points="240 319, 243.4797 326.2036, 236.5203 326.2036" style="stroke: rgb(67%,35%,8%); stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,35%,8%); fill-rule: evenodd;"/>
+			<text x="248.0" y="345.0" style="font-family: Arial; font-size: 9px;fill: rgb(67%,35%,8%); stroke:none;" transform="translate(0,690) scale(1,-1)">1. consulta por id</text>
+			<path d="M 240,265 L 240,219 Z" style="stroke: rgb(13%,30%,43%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="240 219, 243.4797 226.2036, 236.5203 226.2036" style="stroke: rgb(13%,30%,43%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,30%,43%); fill-rule: evenodd;"/>
+			<text x="248.0" y="245.0" style="font-family: Arial; font-size: 9px;fill: rgb(13%,30%,43%); stroke:none;" transform="translate(0,490) scale(1,-1)">2. localiza registro</text>
+			<path d="M 240,165 L 80,119 Z" style="stroke: rgb(13%,30%,43%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="80 119, 87.88461 117.6461, 85.96166 124.3347" style="stroke: rgb(13%,30%,43%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,30%,43%); fill-rule: evenodd;"/>
+			<path d="M 240,165 L 240,119 Z" style="stroke: rgb(13%,30%,43%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="240 119, 243.4797 126.2036, 236.5203 126.2036" style="stroke: rgb(13%,30%,43%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,30%,43%); fill-rule: evenodd;"/>
+			<path d="M 240,165 L 400,119 Z" style="stroke: rgb(13%,30%,43%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="400 119, 394.0383 124.3347, 392.1154 117.6461" style="stroke: rgb(13%,30%,43%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,30%,43%); fill-rule: evenodd;"/>
+			<text x="190.471435546875" y="143" style="font-family: Arial; font-size: 9px;fill: rgb(13%,30%,43%); stroke:none;" transform="translate(0,286) scale(1,-1)">3. lectura de colecciones</text>
+			<text x="117.7197265625" y="31" style="font-family: Arial; font-size: 10px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,62) scale(1,-1)">4. Se arma la ficha y se devuelve al servicio solicitante.</text>
+			<path d="M 14,8 L 49,8 Z" style="stroke: rgb(13%,30%,43%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<text x="55" y="5" style="font-family: Arial; font-size: 9px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,10) scale(1,-1)">Datos</text>
+			<path d="M 130,8 L 165,8 Z" style="stroke: rgb(67%,35%,8%); stroke-linecap: butt; stroke-width: 1.5; stroke-dasharray: 5, 3;"/>
+			<text x="171" y="5" style="font-family: Arial; font-size: 9px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,10) scale(1,-1)">Señal de consulta o control</text>
+		</g>
+	</g>
+</svg>

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="480" height="430" preserveAspectRatio="xMinYMin meet" viewBox="0 0 480 430" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="480" height="430"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-430)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="10" y="365" width="200" height="54" rx="7" ry="7" style="stroke: rgb(13%,30%,43%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<text x="39.09619140625" y="399" style="font-family: Arial-Bold; font-size: 11px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,798) scale(1,-1)">Cliente EVCache · región A</text>
+			<text x="64.73193359375" y="378" style="font-family: Arial; font-size: 9px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,756) scale(1,-1)">Escritura o eliminación</text>
+			<rect x="275" y="365" width="195" height="54" rx="7" ry="7" style="stroke: rgb(13%,30%,43%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<text x="321.461181640625" y="399" style="font-family: Arial-Bold; font-size: 11px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,798) scale(1,-1)">EVCache · región A</text>
+			<text x="334.109375" y="378" style="font-family: Arial; font-size: 9px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,756) scale(1,-1)">Clave -&gt; valor local</text>
+			<rect x="10" y="265" width="200" height="54" rx="7" ry="7" style="stroke: rgb(13%,30%,43%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<text x="47.65771484375001" y="299" style="font-family: Arial-Bold; font-size: 11px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,598) scale(1,-1)">Registro Kafka del WAL</text>
+			<text x="51.21435546874999" y="278" style="font-family: Arial; font-size: 9px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,556) scale(1,-1)">Evento con clave y operación</text>
+			<rect x="10" y="165" width="200" height="54" rx="7" ry="7" style="stroke: rgb(13%,30%,43%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<text x="54.0869140625" y="199" style="font-family: Arial-Bold; font-size: 11px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,398) scale(1,-1)">Consumidor del WAL</text>
+			<text x="71.479736328125" y="178" style="font-family: Arial; font-size: 9px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,356) scale(1,-1)">Lectura del registro</text>
+			<rect x="275" y="165" width="195" height="54" rx="7" ry="7" style="stroke: rgb(13%,30%,43%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<text x="329.415771484375" y="199" style="font-family: Arial-Bold; font-size: 11px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,398) scale(1,-1)">Writer · región B</text>
+			<text x="334.476318359375" y="178" style="font-family: Arial; font-size: 9px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,356) scale(1,-1)">Aplica la operación</text>
+			<rect x="275" y="65" width="195" height="54" rx="7" ry="7" style="stroke: rgb(13%,30%,43%); stroke-linecap: butt; stroke-width: 1; fill: rgb(92%,95%,96%); fill-rule: evenodd;"/>
+			<text x="321.461181640625" y="99" style="font-family: Arial-Bold; font-size: 11px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,198) scale(1,-1)">EVCache · región B</text>
+			<text x="326.350830078125" y="78" style="font-family: Arial; font-size: 9px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,156) scale(1,-1)">Copia de clave -&gt; valor</text>
+			<path d="M 210,392 L 275,392 Z" style="stroke: rgb(13%,30%,43%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="275 392, 267.7964 395.4797, 267.7964 388.5203" style="stroke: rgb(13%,30%,43%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,30%,43%); fill-rule: evenodd;"/>
+			<text x="228.738525390625" y="402" style="font-family: Arial; font-size: 9px;fill: rgb(13%,30%,43%); stroke:none;" transform="translate(0,804) scale(1,-1)">1. dato</text>
+			<path d="M 110,365 L 110,319 Z" style="stroke: rgb(13%,30%,43%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="110 319, 113.4797 326.2036, 106.5203 326.2036" style="stroke: rgb(13%,30%,43%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,30%,43%); fill-rule: evenodd;"/>
+			<text x="118.0" y="345.0" style="font-family: Arial; font-size: 9px;fill: rgb(13%,30%,43%); stroke:none;" transform="translate(0,690) scale(1,-1)">2. cambio</text>
+			<path d="M 110,265 L 110,219 Z" style="stroke: rgb(13%,30%,43%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="110 219, 113.4797 226.2036, 106.5203 226.2036" style="stroke: rgb(13%,30%,43%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,30%,43%); fill-rule: evenodd;"/>
+			<text x="118.0" y="245.0" style="font-family: Arial; font-size: 9px;fill: rgb(13%,30%,43%); stroke:none;" transform="translate(0,490) scale(1,-1)">3. evento</text>
+			<path d="M 210,192 L 275,192 Z" style="stroke: rgb(13%,30%,43%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="275 192, 267.7964 195.4797, 267.7964 188.5203" style="stroke: rgb(13%,30%,43%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,30%,43%); fill-rule: evenodd;"/>
+			<text x="226.488525390625" y="202" style="font-family: Arial; font-size: 9px;fill: rgb(13%,30%,43%); stroke:none;" transform="translate(0,404) scale(1,-1)">4. envío</text>
+			<path d="M 373,165 L 373,119 Z" style="stroke: rgb(13%,30%,43%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<polygon points="373 119, 376.4797 126.2036, 369.5203 126.2036" style="stroke: rgb(13%,30%,43%); stroke-linecap: butt; stroke-width: 1; fill: rgb(13%,30%,43%); fill-rule: evenodd;"/>
+			<text x="381.0" y="145.0" style="font-family: Arial; font-size: 9px;fill: rgb(13%,30%,43%); stroke:none;" transform="translate(0,290) scale(1,-1)">5. actualiza copia</text>
+			<path d="M 275,170 L 210,170 Z" style="stroke: rgb(67%,35%,8%); stroke-linecap: butt; stroke-width: 1.5; stroke-dasharray: 5, 3;"/>
+			<polygon points="210 170, 217.2036 166.5203, 217.2036 173.4797" style="stroke: rgb(67%,35%,8%); stroke-linecap: butt; stroke-width: 1; fill: rgb(67%,35%,8%); fill-rule: evenodd;"/>
+			<text x="210.982421875" y="157" style="font-family: Arial; font-size: 9px;fill: rgb(67%,35%,8%); stroke:none;" transform="translate(0,314) scale(1,-1)">reintento si falla</text>
+			<text x="119.1015625" y="31" style="font-family: Arial; font-size: 10px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,62) scale(1,-1)">Esquema simplificado de replicación; no incluye video.</text>
+			<path d="M 14,8 L 49,8 Z" style="stroke: rgb(13%,30%,43%); stroke-linecap: butt; stroke-width: 1.5;"/>
+			<text x="55" y="5" style="font-family: Arial; font-size: 9px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,10) scale(1,-1)">Datos</text>
+			<path d="M 130,8 L 165,8 Z" style="stroke: rgb(67%,35%,8%); stroke-linecap: butt; stroke-width: 1.5; stroke-dasharray: 5, 3;"/>
+			<text x="171" y="5" style="font-family: Arial; font-size: 9px;fill: rgb(9%,16%,22%); stroke:none;" transform="translate(0,10) scale(1,-1)">Señal de consulta o control</text>
+		</g>
+	</g>
+</svg>
